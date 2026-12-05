@@ -9,6 +9,15 @@
    "approved_by": "Ray",
    "approved_on": "2026-09-12",
    "note": "Approved R1 corpus, moved byte-exact from cloud-hermes-lucy ba461b7. Ray authorized it for real-provider testing on 2026-09-24. Serving it in production is part of the cutover approval (C8)."
+  },
+  {
+   "release_id": "homes-knowledge:r2",
+   "file": "knowledge/r2/utopia-public-knowledge.r2.json",
+   "canonical_digest": "0c4a35f52a6f26da1313fcf9c26ab8fb0a5bc90f6664e221fd5a659641694314",
+   "file_sha256": "630feec6791f9a012fc99347bd8ea27879d3f82ff3119a44bd768d534bd33e3c",
+   "approved_by": "Ray",
+   "approved_on": "2026-12-05",
+   "note": "Proposed by tools/knowledge_sync.py from the website property feed; approved by merging its pull request."
   }
  ]
 }
